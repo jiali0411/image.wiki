@@ -13,14 +13,14 @@ barplot(counts, main="Car Distribution", horiz=TRUE,
 - delete a file, for example delete README.md
 - revert to before adding the R codes
 
-## Wiki page
+## Wiki page - slide 6
 - create a new page: tutorial
 - create a link [[tutorial update]]
 - go to tutorial, add a line: today is Tuesday. 
 - delete tutorial update
 - search wiki
 
-## wiki markdown
+## wiki markdown - slide 9
 **Headers**   
 # Header1 with \#
 ## Header2 with \##
@@ -67,4 +67,4 @@ This is third line.
 
 **Images**
 
-A logo ![](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
+A logo ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Futsports.com%2F&psig=AOvVaw1J8HeHdiCArQhPGq77x8ZT&ust=1591734818176000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICU07WI8-kCFQAAAAAdAAAAABAD)
