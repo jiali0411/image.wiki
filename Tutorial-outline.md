@@ -67,4 +67,4 @@ This is third line.
 
 **Images**
 
-A logo ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Futsports.com%2F&psig=AOvVaw1J8HeHdiCArQhPGq77x8ZT&ust=1591734818176000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICU07WI8-kCFQAAAAAdAAAAABAD)
+A logo ![](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
