@@ -13,12 +13,21 @@ barplot(counts, main="Car Distribution", horiz=TRUE,
 - delete a file, for example delete README.md
 - revert to before adding the R codes
 
+### Task 1
+- In the BiGG2020_CoolAnts/BiGG2020_CrackNAg repo, create an Rcode_initial/ folder, drop your bioinformatics on-boarding R files into your folder.
+
 ## Wiki page - slide 6
 - create a new page: tutorial
 - create a link [[tutorial update]]
 - go to tutorial, add a line: today is Tuesday. 
 - delete tutorial update
 - search wiki
+
+### Task 2
+- Create a wiki home page in the project repo. 
+- Create a new wiki page called `Markdown Notes (initial)`.
+- Write down the date
+- save pages
 
 ## wiki markdown - slide 9
 **Headers**   
@@ -68,3 +77,4 @@ This is third line.
 **Images**
 
 A logo ![](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
+
